@@ -1,0 +1,5 @@
+169,130,98
+
+78,52,46
+
+string connection = @"Data Source=.\SQLEXPRESS;Initial Catalog=resturantsystem;Integrated Security=True;Encrypt=True;Trust Server Certificate=True";
